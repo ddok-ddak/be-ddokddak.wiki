@@ -32,10 +32,10 @@
     void deleteCategoryById() throws Exception {
 
         // when, then
-        mockMvc.perform(delete("/api/v1/categories/3"))
-                .andExpect(status().isOk())
-                .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_JSON))
-                .andDo(print());
+        mockMvc.perform(delete("/api/v1/categories/3").with(csrf()))
+                  .andExpect(status().isOk())
+                  .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_JSON))
+                  .andDo(print());
     }
 
     ```
