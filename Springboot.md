@@ -1,7 +1,6 @@
-# Springboot
 스프링부트를 사용하면서 발생하는 이슈를 모아둡니다.
 
-## 스프링 시큐리티 오류 혹은 이슈
+# 스프링 시큐리티 오류 혹은 이슈
 
 ### allowCredentials with wildcard
 <img width="689" alt="image" src="https://user-images.githubusercontent.com/62924471/206460631-4a959597-69d1-4f0c-a07f-b2a047826899.png">
